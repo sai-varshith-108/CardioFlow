@@ -56,7 +56,7 @@ CardioFlow/
 ├── Reports/
 │   └── .gitkeep
 │
-├── CardioFlow_Logbook.pdf
+├── Capstone_Logbook.pdf
 │
 └── README.md
 ```
